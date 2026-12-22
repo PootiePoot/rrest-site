@@ -27,7 +27,7 @@
     "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/ocean_surf.ogg",
     "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/ocean_surf.jpg",
     "isPremium": true,
-    "sizeBytes": 433255
+    "sizeBytes": 435637
   },
   {
     "id": "forest_wind",
@@ -47,7 +47,7 @@
     "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/hearth_fire.ogg",
     "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/hearth_fire.jpg",
     "isPremium": true,
-    "sizeBytes": 439371
+    "sizeBytes": 448024
   },
   {
     "id": "deep_drone",
