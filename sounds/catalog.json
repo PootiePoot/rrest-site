@@ -1,0 +1,62 @@
+[
+  {
+    "id": "brown_noise",
+    "name": "Brown Noise",
+    "subtitle": "Deep warm low-end rumble",
+    "category": "NOISE",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/brown_noise.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/brown_noise.jpg",
+    "isPremium": false,
+    "sizeBytes": 440133
+  },
+  {
+    "id": "green_noise",
+    "name": "Green Noise",
+    "subtitle": "Balanced natural spectrum",
+    "category": "FOCUS",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/green_noise.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/green_noise.jpg",
+    "isPremium": false,
+    "sizeBytes": 441621
+  },
+  {
+    "id": "ocean_surf",
+    "name": "Ocean Surf",
+    "subtitle": "Slow moonlit rolling waves",
+    "category": "NATURE",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/ocean_surf.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/ocean_surf.jpg",
+    "isPremium": true,
+    "sizeBytes": 428435
+  },
+  {
+    "id": "forest_wind",
+    "name": "Forest Wind",
+    "subtitle": "Night breeze through pines",
+    "category": "NATURE",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/forest_wind.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/forest_wind.jpg",
+    "isPremium": true,
+    "sizeBytes": 436541
+  },
+  {
+    "id": "hearth_fire",
+    "name": "Hearth Fire",
+    "subtitle": "Warm embers & soft crackle",
+    "category": "COZY",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/hearth_fire.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/hearth_fire.jpg",
+    "isPremium": true,
+    "sizeBytes": 439371
+  },
+  {
+    "id": "deep_drone",
+    "name": "Deep Drone",
+    "subtitle": "Warm harmonic sleep pad",
+    "category": "FOCUS",
+    "audioUrl": "https://pootiepoot.github.io/rrest-site/sounds/deep_drone.ogg",
+    "imageUrl": "https://pootiepoot.github.io/rrest-site/sounds/deep_drone.jpg",
+    "isPremium": true,
+    "sizeBytes": 652696
+  }
+]
